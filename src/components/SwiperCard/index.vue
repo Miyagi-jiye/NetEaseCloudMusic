@@ -28,7 +28,7 @@ import { Swiper, SwiperSlide } from "swiper/vue";
 import "swiper/css";
 import "swiper/css/effect-cards";
 // import required modules
-import { EffectCards } from "swiper";
+import { EffectCards } from "swiper/modules";
 
 const modules = [EffectCards]// swiper功能模块
 

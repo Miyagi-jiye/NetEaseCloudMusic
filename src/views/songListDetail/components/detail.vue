@@ -20,7 +20,7 @@
 </template>
 
 <script setup>
-import ImgCard from '@/components/imgCard/index.vue'// 引入图片组件
+import ImgCard from '@/components/ImgCard/index.vue'// 引入图片组件
 import Description from '@/views/songListDetail/components/description.vue'// 描述组件
 import { useSongListDetailStore } from '@/stores/songListDetail.js'
 import { useRouter } from 'vue-router'

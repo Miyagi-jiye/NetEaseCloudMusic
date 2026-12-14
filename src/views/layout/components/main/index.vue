@@ -27,7 +27,7 @@
 </template>
 
 <script setup>
-import LoadingPage from '@/components/loadingPage/index.vue';
+import LoadingPage from '@/components/LoadingPage/index.vue';
 import DiscoverSkeleton from "./skeleton/discover.vue";// 发现页骨架屏
 import SongListDetailSkeleton from "./skeleton/songListDetail.vue";// 歌单详情页骨架屏
 import { ref } from 'vue'

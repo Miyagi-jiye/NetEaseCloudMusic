@@ -80,7 +80,7 @@
 </template>
 
 <script setup>
-import LoadingPage from '@/components/loadingPage/block.vue';// 加载中
+import LoadingPage from '@/components/LoadingPage/block.vue';// 加载中
 import MvListItem from '@/components/MvListItem/index.vue'// mv列表
 import UserListItem from '@/components/UserListItem/index.vue'// 用户列表
 import PlayListItem from '@/components/PlayListItem/index.vue'// 歌单列表
