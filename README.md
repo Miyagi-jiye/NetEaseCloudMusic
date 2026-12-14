@@ -42,6 +42,8 @@ http://miyagi-jiye.gitee.io/net-ease-cloud-music
    npm install
    ```
 
+   项目要求 Node.js 20.19+（或 22.12+）。开发环境默认通过 Vite 代理访问网易云 API；生产环境默认使用 `https://www.guowei.fun`。如需指定其他 API 服务，可在启动或构建前设置 `VITE_API_BASE_URL`（必须使用 HTTPS）。
+
 4. 运行项目
 
    ```sh
@@ -57,4 +59,9 @@ http://miyagi-jiye.gitee.io/net-ease-cloud-music
 6. 打包项目
    ```sh
    npm run build
+   ```
+
+7. 运行测试
+   ```sh
+   npm test
    ```

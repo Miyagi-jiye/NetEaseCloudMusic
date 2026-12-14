@@ -57,7 +57,7 @@
 <script setup>
 import PlayAllFunctionBar from "@/components/PlayAllFunctionBar/index.vue"//播放全部组件
 import MvListItem from "@/components/MvListItem/index.vue"// mv列表项
-import AlbumListItem from '@/components/albumListItem/index.vue'// 专辑列表组件
+import AlbumListItem from '@/components/AlbumListItem/index.vue'// 专辑列表组件
 import SongListItem from '@/components/SongListItem/index.vue'// 歌曲列表项组件
 import { useArtistListDetailStore } from '@/stores/artistListDetail.js'
 import { useRoute } from 'vue-router';

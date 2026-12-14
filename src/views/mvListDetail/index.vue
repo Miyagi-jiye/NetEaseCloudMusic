@@ -65,7 +65,7 @@ import "vue3-video-play/dist/style.css"; // vue3-video-play插件样式文件
 import { videoPlay } from "vue3-video-play"; // vue3-video-play插件
 import { reactive, watch, onMounted } from "vue";
 import { useMvListDetailStore } from '@/stores/mvListDetail.js'
-import { useAudioStore } from '@/stores/audio.js'
+import { useAudioStore } from '@/stores/Audio.js'
 import { useRoute } from 'vue-router'
 import { filterPlayCount } from '@/utils/useFilter.js'
 

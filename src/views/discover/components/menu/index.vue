@@ -16,7 +16,7 @@
 import { Swiper, SwiperSlide } from "swiper/vue";
 import "swiper/css";
 import "swiper/css/free-mode";// 自由模式
-import { FreeMode } from "swiper";
+import { FreeMode } from "swiper/modules";
 // Import Swiper Vue.js components
 import { storeToRefs } from 'pinia';// 解决响应式丢失问题
 import { useDiscoverStore } from "@/stores/discover.js"// 引入store

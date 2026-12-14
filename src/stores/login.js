@@ -109,7 +109,7 @@ export const useLoginStore = defineStore(
     // 自己配置
     persist: {
       // key: 'storekey',
-      // storage: window.sessionStorage,
+      storage: window.sessionStorage,
       paths: ['isLogin', 'cookie'],//选择你要存储的数据 
     }
   }

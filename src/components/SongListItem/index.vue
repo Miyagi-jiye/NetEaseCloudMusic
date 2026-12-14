@@ -50,11 +50,12 @@
 </template>
 
 <script setup>
-import Tags from '@/components/tags/index.vue'// 引入标签组件
+import Tags from '@/components/Tags/index.vue'// 引入标签组件
 import MVIcon from '@/components/MVIcon/index.vue'// MV图标组件
 import PlayingIcon from '@/components/PlayingIcon/index.vue'// 播放图标组件
 import { useAudioStore } from '@/stores/Audio.js';
 import { toRaw } from 'vue';
+import { highlightText } from '@/utils/highlightText.js'
 
 const { audioData, playSong } = useAudioStore()
 const props = defineProps({
@@ -73,15 +74,16 @@ const props = defineProps({
 })
 
 // 匹配所有关键字，高亮
-const reg = new RegExp(props.keyword, 'g')
 // 让搜索关键字失去响应式
 const keyword = toRaw(props.keyword)
 // 高亮关键字(css样式已在全局定义)
 function highlightName(str) {
-  return str.replace(reg, `<span class="${audioData.song.id == props.config.id ? 'active' : 'highlight'}">${keyword}</span>`)
+  const className = audioData.song.id == props.config.id ? 'active' : 'highlight'
+  return highlightText(str, keyword, className)
 }
 function highlightAlia(str) {
-  return str.replace(reg, `<span class="${audioData.song.id == props.config.id ? '' : 'highlight'}">${keyword}</span>`)
+  const className = audioData.song.id == props.config.id ? '' : 'highlight'
+  return highlightText(str, keyword, className)
 }
 </script>
 

@@ -13,7 +13,7 @@
 import { Swiper, SwiperSlide } from "swiper/vue";
 import "swiper/css";
 import "swiper/css/free-mode";// 自由模式
-import { FreeMode } from "swiper";
+import { FreeMode } from "swiper/modules";
 // Import Swiper Vue.js components
 import SongListCard from '@/components/SongListCard/index.vue'// 歌单卡片组件
 import { storeToRefs } from 'pinia';// 解决响应式丢失问题

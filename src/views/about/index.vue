@@ -59,8 +59,6 @@ async function getData(url = '', data = {}) {
 }
 // 列出仓库的所有动态
 // GET https://gitee.com/api/v5/repos/{owner}/{repo}/events
-// 必选参数：
-// access_token：通过OAuth授权获得的access_token (a695a49a95f8eab098ea0446068d4457)
 // owner：仓库所属空间地址(企业、组织或个人的地址path),
 // repo：仓库路径(path)
 // 可选参数：
@@ -68,10 +66,9 @@ async function getData(url = '', data = {}) {
 // prev_id：上一页最后一条动态的id，用于获取下一页动态
 const owner = 'miyagi-jiye'
 const repo = 'net-ease-cloud-music'
-const access_token = 'af7f83ea3dcd99c1a7cab7b454e3d215'
 const limit = 100
 const prev_id = 0
-const url = `https://gitee.com/api/v5/repos/${owner}/${repo}/events?access_token=${access_token}&limit=${limit}`
+const url = `https://gitee.com/api/v5/repos/${owner}/${repo}/events?limit=${limit}`
 
 res.value = await getData(url)
 console.log("gitee仓库动态", res.value)

@@ -149,8 +149,6 @@ const actions = [
       isLogin.value = false
       // cookie
       cookie.value = ''
-      // 清空缓存数据
-      localStorage.clear()
       // 暂停播放
       play(false)
       // 跳转到登录页面
@@ -165,8 +163,7 @@ const actions = [
 function settingItemClick(e) {
   console.log(e)
   if (e == '清空缓存') {
-    localStorage.clear()
-    sessionStorage.clear()
+    sessionStorage.removeItem('login')
     play(false)
     console.log('清空缓存')
     // 刷新页面

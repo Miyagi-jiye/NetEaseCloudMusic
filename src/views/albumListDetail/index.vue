@@ -59,7 +59,7 @@
 import SubCard from '@/views/songListDetail/components/subCard.vue'// 引入收藏，评论，分享组件
 import SongListItem from "@/components/SongListItem/index.vue"// 歌曲列表项
 import FunctionBar from '@/views/songListDetail/components/functionBar.vue'// 操作栏组件
-import ImgCard from '@/components/imgCard/index.vue'// 图片组件
+import ImgCard from '@/components/ImgCard/index.vue'// 图片组件
 import Description from '@/views/songListDetail/components/description.vue'// 描述组件
 import { useAlbumListDetailStore } from '@/stores/albumListDetail.js'
 import { watch } from 'vue'

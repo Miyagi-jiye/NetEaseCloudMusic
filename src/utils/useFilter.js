@@ -74,16 +74,20 @@ export function filterPlayCount(playCount) {
   }
 }
 
-// 时间戳转换成日期格式(毫秒转换),参数是时间戳(必填)和格式(可选),默认格式为yyyy-MM-dd hh:mm:ss
-export function formatDate(time, fmt) {
+// 时间戳转换成日期格式(毫秒转换),默认格式为yyyy/MM/dd
+export function formatDate(time, fmt = 'yyyy/MM/dd') {
   let date = new Date(time)//时间戳为10位需*1000，时间戳为13位的话不需乘1000
+  if (Number.isNaN(date.getTime())) return ''
   let year = date.getFullYear()//年
-  let month = date.getMonth() + 1//月
-  let day = date.getDate()//日
-  let hour = date.getHours()//时
-  let minute = date.getMinutes()//分
-  let second = date.getSeconds()//秒
-  return year + '/' + month + '/' + day
+  const values = {
+    yyyy: String(year),
+    MM: String(date.getMonth() + 1).padStart(2, '0'),
+    dd: String(date.getDate()).padStart(2, '0'),
+    hh: String(date.getHours()).padStart(2, '0'),
+    mm: String(date.getMinutes()).padStart(2, '0'),
+    ss: String(date.getSeconds()).padStart(2, '0'),
+  }
+  return fmt.replace(/yyyy|MM|dd|hh|mm|ss/g, token => values[token])
 }
 
 // 歌曲时长转换，参数是毫秒

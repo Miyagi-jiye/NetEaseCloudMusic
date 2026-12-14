@@ -35,6 +35,8 @@ import directives from "@/directives/index";// 自定义指令
  * SSR: false
  */
 
+localStorage.removeItem('login')
+
 const app = createApp(App)
 const pinia = createPinia();//创建pinia实例
 

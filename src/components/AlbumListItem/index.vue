@@ -26,6 +26,7 @@
 
 <script setup>
 import { formatDate } from '@/utils/useFilter.js'
+import { highlightText } from '@/utils/highlightText.js'
 import { toRaw } from 'vue'
 import { useRouter } from "vue-router"
 
@@ -43,13 +44,12 @@ const props = defineProps({
   keyword: String
 })
 // 匹配所有关键字，高亮
-const reg = new RegExp(props.keyword, 'g')
 // 让搜索关键字失去响应式
 const keyword = toRaw(props.keyword)
 
 // 高亮关键字(css样式已在全局定义)
 function highlight(str) {
-  return str.replace(reg, '<span class="highlight">' + keyword + '</span>')
+  return highlightText(str, keyword)
 }
 //跳转到专辑详情页
 function routerPush(path, query) {
